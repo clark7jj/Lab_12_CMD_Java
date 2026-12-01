@@ -1,0 +1,3 @@
+Hello! This is a test file.
+It's to test the cmd line argument functionality of my FileInspector program.
+This is line three.
